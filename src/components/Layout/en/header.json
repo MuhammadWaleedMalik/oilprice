@@ -1,0 +1,35 @@
+{
+  "logoAlt": "{websiteName} Logo",
+  "nav": {
+    "liveData": "Live Data",
+    "developers": "Developers",
+    "blog": "Blog",
+    "pricing": "Pricing",
+    "docs": "Docs",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "languageSelector": {
+    "heading": "Languages",
+    "changeLanguageLabel": "Change Language",
+    "languages": {
+      "en": {
+        "name": "English",
+        "flag": "🇬🇧"
+      },
+      "zh": {
+        "name": "中文",
+        "flag": "🇨🇳"
+      },
+      "ja": {
+        "name": "日本語",
+        "flag": "🇯🇵"
+      },
+      "es": {
+        "name": "Español",
+        "flag": "🇪🇸"
+      }
+    }
+  }
+}

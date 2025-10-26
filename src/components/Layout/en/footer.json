@@ -1,0 +1,63 @@
+{
+  "footer": {
+    "oilPriceAPI": {
+      "title": "Oil Price API",
+      "items": [
+        "Real-time oil price data and market analytics for developers and enterprises",
+        "About Us",
+        "Contact"
+      ]
+    },
+    "product": {
+      "title": "Product",
+      "items": [
+        "Pricing",
+        "API Documentation",
+        "Code Examples",
+        "Get Started Free",
+        "Dashboard"
+      ]
+    },
+    "resources": {
+      "title": "Resources",
+      "items": [
+        "Blog",
+        "Quick Start Guide",
+        "FAQs",
+        "Support Center",
+        "API Status"
+      ]
+    },
+    "commodities": {
+      "title": "Commodities",
+      "items": [
+        "WTI Crude Oil",
+        "Brent Crude Oil",
+        "Brent Futures API",
+        "Bloomberg Alternative",
+        "Natural Gas",
+        "All Commodities"
+      ]
+    },
+    "legal": {
+      "title": "Legal",
+      "items": [
+        "Privacy Policy",
+        "Terms of Service",
+        "Security",
+        "Sitemap"
+      ]
+    },
+    "copyright": "© 2025 OIL PRICE API. ALL RIGHTS RESERVED."
+  },
+  "languageSelector": {
+    "heading": "Languages",
+    "changeLanguageLabel": "Change Language",
+    "languages": {
+      "en": { "name": "English", "flag": "🇬🇧" },
+      "zh": { "name": "中文", "flag": "🇨🇳" },
+      "ja": { "name": "日本語", "flag": "🇯🇵" },
+      "es": { "name": "Español", "flag": "🇪🇸" }
+    }
+  }
+}

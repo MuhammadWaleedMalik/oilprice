@@ -1,0 +1,260 @@
+{
+  "page1": {
+    "title": "Real-Time Oil Price Data API",
+    "subtitle": "Accurate, reliable oil price data for your applications",
+    "description": "Access real-time and historical oil price data through our robust API. Get Brent Crude, WTI, and other major oil benchmarks with enterprise-grade reliability.",
+    "cta1": {
+      "text": "Start Free Trial",
+      "to": "/signup"
+    },
+    "cta2": {
+      "text": "View Documentation",
+      "to": "/docs"
+    }
+  },
+  "page2": {
+    "title": "Choose Your Professional Path ",
+    "subtitle": "Whether you need Bloomberg alternatives or professional futures data, we have the right solution for your analysis needs.",
+    "features": [
+      {
+        "title": "Bloomberg Alternative",
+        "subtitle": "For Budget-Conscious Analysts",
+        "description": "Professional-grade oil analysis at 94% savings vs Bloomberg Terminal. Perfect for analysts who need institutional data but can't afford $25K/year enterprise tools.",
+        "ticks": [
+          {"text": "Excel integration & templates"},
+          {"text": "Professional market analysis"},
+          {"text": "$1,500-3,000/year (vs $25K Bloomberg)"}
+        ],
+        "cta": {
+          "text": "Learn more",
+          "to": "/blogs"
+        }
+      },
+      {
+        "title": "ICE Brent Futures API",
+        "subtitle": "Professional Trading Data",
+        "description": "Complete term structure analytics with 96 contract months. Real-time calendar spreads, contango/backwardation analysis, and professional-grade futures data.",
+        "ticks": [
+          {"text": "96 consecutive contract months"},
+          {"text": "Real-time spreads & curve analysis"},
+          {"text": "Professional trading insights"}
+        ],
+        "cta": {
+          "text": "Explore data",
+          "to": "blogs"
+        }
+      }
+    ]
+  },
+  "page3": {
+    "title": "",
+    "services": [
+      {
+        "title": "Real-Time Updates",
+        "description": "Market data refreshed every 5 minutes with sub-second API response times"
+      },
+      {
+        "title": "Enterprise Reliability",
+        "description": "Comprehensive data for refined petroleum products across global markets and regions."
+      },
+      {
+        "title": "Market Analysis",
+        "description": "Advanced analytics and insights to help you make informed trading decisions."
+      }
+    ]
+  },
+  "page4": {
+    "title": "Live Commodity Prices",
+    "oilPrices": [
+      {
+        "name": "Brent Crude Oil",
+        "price": "$82.09",
+        "change": "+0.45",
+        "percentage": "+0.55%",
+        "unit": "per barrel"
+      },
+      {
+        "name": "WTI Crude Oil",
+        "price": "$78.15",
+        "change": "+0.32",
+        "percentage": "+0.41%",
+        "unit": "per barrel"
+      },
+      {
+        "name": "Natural Gas",
+        "price": "$2.85",
+        "change": "-0.03",
+        "percentage": "-1.04%",
+        "unit": "per MMBtu"
+      },
+      {
+        "name": "Heating Oil",
+        "price": "$2.68",
+        "change": "+0.12",
+        "percentage": "+0.45%",
+        "unit": "per gallon"
+      }
+    ]
+  },
+  "page5": {
+    "title": "Trusted by Industry Leaders",
+    "partners": [
+      {"name": "Company A", "logo": ""},
+      {"name": "Company B", "logo": ""},
+      {"name": "Company C", "logo": ""},
+      {"name": "Company D", "logo": ""},
+      {"name": "Company E", "logo": ""}
+    ]
+  },
+  "page6": {
+    "title": "Start Risk-Free Today",
+    "features": [
+      {
+        "title": "No Credit Cards",
+        "description": "Start your free trial without any payment information"
+      },
+      {
+        "title": "Cancel Anytime",
+        "description": "No long-term commitments or hidden fees."
+      },
+      {
+        "title": "60-Second Setup",
+        "description": "Get started in under a minute with our simple API"
+      },
+      {
+        "title": "99.9% Uptime",
+        "description": "Enterprise-grade reliability with SLA guarantee"
+      }
+    ]
+  },
+  "page7": {
+    "title": "Explore Live Market Data",
+    "subtitle": "See our real-time oil and natural gas prices in action. Plus exclusive drilling intelligence data with Reservoir Mastery tier.",
+    "description": "Browse All Energy Comodities ",
+    "plans": [
+      {
+        "title": "Brent Crude Oil",
+        "subtitle": "USD per barrel",
+        "price": "$62.09"
+      },
+      {
+        "title": "WTI Crude Oil",
+        "subtitle": "Usd per barrel",
+        "price": "$149"
+      },
+      {
+        "title": "Natural Gas",
+        "subtitle": "Usd per barrel",
+        "price": "$499"
+      }
+    ]
+  },
+  "page8": {
+    "title": "🛢️ Exclusive Drilling Intelligence",
+    "description": "Available only with Reservoir Mastery tier - Save 98% vs traditional sources.",
+    "offerings": [
+      {
+        "title": "US Rig Count",
+        "description": "Deep insights into market trends, volatility, and trading patterns with advanced analytics.",
+        "cta": {
+          "text": "View Analytics",
+          "to": "/blogs"
+        }
+      },
+      {
+        "title": "API Integration",
+        "description": "Easy-to-integrate REST API with comprehensive documentation and client libraries.",
+        "cta": {
+          "text": "View Docs",
+          "to": "/blogs"
+        }
+      }
+    ]
+  },
+  "page9": {
+    "title": "Choose Your Perfect Plan  ",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$49",
+        "period": "month",
+        "features": [
+          {"text": "1,000 API calls/day", "available": true},
+          {"text": "Real-time data", "available": true},
+          {"text": "1 year historical data", "available": true},
+          {"text": "Email support", "available": true},
+          {"text": "Advanced analytics", "available": false}
+        ],
+        "cta": {
+          "text": "Start Free Trial",
+          "to": "/signup/starter"
+        }
+      },
+      {
+        "name": "Professional",
+        "price": "$149",
+        "period": "month",
+        "features": [
+          {"text": "10,000 API calls/day", "available": true},
+          {"text": "Real-time data", "available": true},
+          {"text": "5 years historical data", "available": true},
+          {"text": "Priority support", "available": true},
+          {"text": "Advanced analytics", "available": true}
+        ],
+        "cta": {
+          "text": "Start Free Trial",
+          "to": "/signup/professional"
+        }
+      },
+      {
+        "name": "Enterprise",
+        "price": "$499",
+        "period": "month",
+        "features": [
+          {"text": "Unlimited API calls", "available": true},
+          {"text": "Real-time data", "available": true},
+          {"text": "Full historical data", "available": true},
+          {"text": "24/7 dedicated support", "available": true},
+          {"text": "Advanced analytics", "available": true}
+        ],
+        "cta": {
+          "text": "Contact Sales",
+          "to": "/contact"
+        }
+      }
+    ]
+  },
+  "page10": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Join thousands of developers and enterprises using our oil price data API",
+    "cta": {
+      "text": "Start Your Free Trial",
+      "to": "/signup"
+    }
+  },
+  "page11": {
+    "title": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "question": "How often is the oil price data updated?",
+        "answer": "Our real-time data is updated every minute during market hours. We provide continuous streaming updates for active trading sessions and periodic updates for after-hours trading."
+      },
+      {
+        "question": "What oil benchmarks do you support?",
+        "answer": "We support all major crude oil benchmarks including Brent Crude, WTI (West Texas Intermediate), Dubai Crude, and OPEC Reference Basket, along with various regional benchmarks."
+      },
+      {
+        "question": "Can I get historical data?",
+        "answer": "Yes, we provide comprehensive historical data going back 20+ years for most benchmarks. You can access daily, weekly, and monthly historical prices through our API."
+      },
+      {
+        "question": "Is there a free trial available?",
+        "answer": "Yes, we offer a 14-day free trial for all our plans. You get full access to our API with generous usage limits during the trial period."
+      }
+    ]
+  },
+  "page12": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions about our oil price data API? Our team is here to help you get started and answer any questions you may have."
+  }
+}

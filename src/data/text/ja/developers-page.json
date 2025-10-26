@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "title": "私たちの開発チーム",
+    "subtitle": "OilPriceAPIの背後にある天才たちに会いましょう"
+  },
+  "team": {
+    "title": "私たちのコア開発者",
+    "subtitle": "エネルギー データのイノベーションを推進する情熱的な専門家",
+    "members": [
+      {
+        "name": "アレックス・ジョンソン",
+        "role": "シニアバックエンド開発者",
+        "description": "アレックスは、当社の堅牢なAPIインフラの開発を主導し、シームレスなデータ配信と高性能を確保します。",
+        "howServes": [
+          "リアルタイムデータ処理のためのスケーラブルなマイクロサービスの設計",
+          "セキュアな認証とレート制限の実装",
+          "サブセカンド応答時間のためのデータベースクエリの最適化",
+          "正確な価格フィードのためにデータサイエンティストと協力"
+        ],
+        "contact": {
+          "email": "alex@oilpriceapi.com",
+          "github": "https://github.com/alexjohnson"
+        },
+        "avatar": "https://via.placeholder.com/64?text=AJ"
+      },
+      {
+        "name": "マリア・ガルシア",
+        "role": "フルスタック開発者",
+        "description": "マリアは、直感的な開発者ツールとドキュメントを構築し、当社のAPIをすべてのスキルレベルでアクセスしやすくします。",
+        "howServes": [
+          "複数のプログラミング言語のための包括的なSDKの作成",
+          "ライブ例付きのインタラクティブなAPIドキュメントの開発",
+          "使用状況監視のためのユーザーフレンドリーなダッシュボードの設計",
+          "開発者インサイトのための高度なアナリティクスの統合"
+        ],
+        "contact": {
+          "email": "maria@oilpriceapi.com",
+          "github": "https://github.com/mariagarcia"
+        },
+        "avatar": "https://via.placeholder.com/64?text=MG"
+      },
+      {
+        "name": "ラジ・パテル",
+        "role": "データエンジニア",
+        "description": "ラジは、当社のエネルギー データパイプラインの正確性と信頼性を確保し、リアルタイム市場インサイトを駆動します。",
+        "howServes": [
+          "複数のデータソースのためのETLパイプラインの構築",
+          "データ品質チェックと検証の実装",
+          "コスト効率と速度のためのデータストレージの最適化",
+          "データパイプラインの健康監視とメンテナンス"
+        ],
+        "contact": {
+          "email": "raj@oilpriceapi.com",
+          "github": "https://github.com/rajpatel"
+        },
+        "avatar": "https://via.placeholder.com/64?text=RP"
+      }
+    ]
+  },
+  "cta": {
+    "title": "私たちの開発者コミュニティに参加",
+    "text": "今日からOilPriceAPIで構築を開始",
+    "to": "/developers/signup"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "footer": {
+    "oilPriceAPI": {
+      "title": "石油価格 API",
+      "items": [
+        "開発者・企業向けのリアルタイム石油価格データと市場分析",
+        "私たちについて",
+        "お問い合わせ"
+      ]
+    },
+    "product": {
+      "title": "製品",
+      "items": [
+        "料金",
+        "API ドキュメント",
+        "コード例",
+        "無料で始める",
+        "ダッシュボード"
+      ]
+    },
+    "resources": {
+      "title": "リソース",
+      "items": [
+        "ブログ",
+        "クイックスタートガイド",
+        "よくある質問",
+        "サポートセンター",
+        "API ステータス"
+      ]
+    },
+    "commodities": {
+      "title": "商品",
+      "items": [
+        "WTI 原油",
+        "ブレント原油",
+        "ブレント先物 API",
+        "Bloomberg 代替",
+        "天然ガス",
+        "すべての商品"
+      ]
+    },
+    "legal": {
+      "title": "法的",
+      "items": [
+        "プライバシーポリシー",
+        "利用規約",
+        "セキュリティ",
+        "サイトマップ"
+      ]
+    },
+    "copyright": "© 2025 石油価格 API。全著作権所有。"
+  },
+  "languageSelector": {
+    "heading": "言語",
+    "changeLanguageLabel": "言語を変更",
+    "languages": {
+      "en": { "name": "English", "flag": "🇬🇧" },
+      "zh": { "name": "中文", "flag": "🇨🇳" },
+      "ja": { "name": "日本語", "flag": "🇯🇵" },
+      "es": { "name": "Español", "flag": "🇪🇸" }
+    }
+  }
+}

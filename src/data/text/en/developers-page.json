@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "title": "Our Developer Team",
+    "subtitle": "Meet the brilliant minds behind OilPriceAPI"
+  },
+  "team": {
+    "title": "Our Core Developers",
+    "subtitle": "Passionate experts driving innovation in energy data",
+    "members": [
+      {
+        "name": "Alex Johnson",
+        "role": "Senior Backend Developer",
+        "description": "Alex leads the development of our robust API infrastructure, ensuring seamless data delivery and high performance.",
+        "howServes": [
+          "Designs scalable microservices for real-time data processing",
+          "Implements secure authentication and rate limiting",
+          "Optimizes database queries for sub-second response times",
+          "Collaborates with data scientists for accurate price feeds"
+        ],
+        "contact": {
+          "email": "alex@oilpriceapi.com",
+          "github": "https://github.com/alexjohnson"
+        },
+        "avatar": "https://via.placeholder.com/64?text=AJ"
+      },
+      {
+        "name": "Maria Garcia",
+        "role": "Full-Stack Developer",
+        "description": "Maria builds intuitive developer tools and documentation, making our API accessible to all skill levels.",
+        "howServes": [
+          "Creates comprehensive SDKs for multiple programming languages",
+          "Develops interactive API documentation with live examples",
+          "Designs user-friendly dashboards for monitoring usage",
+          "Integrates advanced analytics for developer insights"
+        ],
+        "contact": {
+          "email": "maria@oilpriceapi.com",
+          "github": "https://github.com/mariagarcia"
+        },
+        "avatar": "https://via.placeholder.com/64?text=MG"
+      },
+      {
+        "name": "Raj Patel",
+        "role": "Data Engineer",
+        "description": "Raj ensures the accuracy and reliability of our energy data pipelines, powering real-time market insights.",
+        "howServes": [
+          "Builds ETL pipelines for multiple data sources",
+          "Implements data quality checks and validation",
+          "Optimizes data storage for cost-efficiency and speed",
+          "Monitors and maintains data pipeline health"
+        ],
+        "contact": {
+          "email": "raj@oilpriceapi.com",
+          "github": "https://github.com/rajpatel"
+        },
+        "avatar": "https://via.placeholder.com/64?text=RP"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Join Our Developer Community",
+    "text": "Start Building with OilPriceAPI Today",
+    "to": "/developers/signup"
+  }
+}

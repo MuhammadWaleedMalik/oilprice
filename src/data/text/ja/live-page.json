@@ -1,0 +1,337 @@
+{
+  "hero": {
+    "title": "アプリケーション向けリアルタイム油価",
+    "subtitle": "シンプルなAPI。ライブデータ。5分統合。詳細はこちら",
+    "cta1": {
+      "text": "クレジットカード不要 1,000回無料リクエスト",
+      "to": "/signup"
+    },
+    "cta2": {
+      "text": "セキュリティとプライバシーポリシーを表示",
+      "to": "/legal/privacy-policy"
+    },
+    "apiUrl": "api.oilpriceapi.com"
+  },
+  "apiExample": {
+    "title": "ライブAPIレスポンス - WTI原油",
+    "curlRequest": "curl https://api.oilpriceapi.com/v1/prices/latest?by_code=WTI_USD \\\n-H 'Authorization: Token YOUR_API_TOKEN' \\\n-H 'Content-Type: application/json'",
+    "jsonResponse": {
+      "status": "success",
+      "data": {
+        "price": 58.26,
+        "formatted": "$58.26",
+        "currency": "USD",
+        "unit": "barrel",
+        "timestamp": "2025-10-11T08:51:14.897Z",
+        "code": "WTI_USD",
+        "name": "WTI Crude",
+        "source": "api"
+      }
+    },
+    "livePrice": {
+      "value": "$58.26",
+      "unit": "USD/バレル"
+    }
+  },
+  "professionalPath": {
+    "title": "プロフェッショナルな道を選ぶ",
+    "subtitle": "ブルームバーグの代替やプロフェッショナルな先物データが必要な場合、分析ニーズに合ったソリューションを提供します。",
+    "cards": [
+      {
+        "title": "ブルームバーグ代替",
+        "subtitle": "予算重視のアナリスト向け",
+        "description": "ブルームバーグターミナルと比較して94%のコスト削減でプロフェッショナル級の油価分析。年間25,000ドルの企業ツールを負担できないアナリストに最適。",
+        "features": [
+          "Excel統合とテンプレート",
+          "プロフェッショナルな市場分析",
+          "年間1,500～3,000ドル（ブルームバーグの25,000ドルに対し）"
+        ],
+        "cta": {
+          "text": "ブルームバーグ代替を探索",
+          "to": "/bloomberg-alternative"
+        }
+      },
+      {
+        "title": "ICEブレント先物API",
+        "subtitle": "プロフェッショナルな取引データ",
+        "description": "96契約月の完全な期間構造分析。リアルタイムのカレンダースプレッド、コンタンゴ/バックワーデーション分析、プロフェッショナル級の先物データ。",
+        "features": [
+          "96連続契約月",
+          "リアルタイムスプレッドとカーブ分析",
+          "プロフェッショナルな取引インサイト"
+        ],
+        "cta": {
+          "text": "先物APIを探索",
+          "to": "/futures-api"
+        }
+      }
+    ]
+  },
+  "features": [
+    {
+      "title": "リアルタイム更新",
+      "description": "市場データは5分ごとに更新され、API応答時間はサブセカンド"
+    },
+    {
+      "title": "エンタープライズの信頼性",
+      "description": "99.9%稼働率SLA、冗長インフラとグローバルCDN"
+    },
+    {
+      "title": "開発者体験",
+      "description": "包括的なドキュメント、SDK、24/7サポート付きRESTful API"
+    }
+  ],
+  "liveCommodities": {
+    "title": "ライブ商品価格",
+    "updated": "4分前に更新",
+    "items": [
+      {
+        "name": "ブレント原油",
+        "unit": "バレルあたり",
+        "price": "$62.09",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "WTI原油",
+        "unit": "バレルあたり",
+        "price": "$58.24",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "天然ガス",
+        "unit": "MMBtuあたり",
+        "price": "$3.13",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "金",
+        "unit": "トロイオンスあたり",
+        "price": "$4000.40",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "RBOBガソリン",
+        "unit": "ガロンあたり",
+        "price": "$1.81",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "暖房油",
+        "unit": "ガロンあたり",
+        "price": "$2.19",
+        "change": "0.00",
+        "percentage": "0.00%"
+      }
+    ],
+    "footerNote": "価格は5分ごとに更新 • ライブ市場データ"
+  },
+  "trusted": {
+    "title": "世界83社以上の企業から信頼されています",
+    "subtitle": "成長する顧客基盤に参加",
+    "clients": [
+      "lr72energy.com",
+      "zoondia.in",
+      "navig8group.com",
+      "petroreconcavo.com.br",
+      "nptn.io"
+    ]
+  },
+  "performance": {
+    "title": "エンタープライズグレードのパフォーマンス",
+    "subtitle": "APIの信頼性と速度を示すリアルタイムメトリクス。詳細なAPIステータスを表示",
+    "metrics": [
+      {
+        "label": "99.9%",
+        "value": "稼働率保証"
+      },
+      {
+        "label": "5分",
+        "value": "更新頻度"
+      },
+      {
+        "label": "50ms",
+        "value": "平均応答時間"
+      }
+    ]
+  },
+  "riskFree": {
+    "title": "今日からリスクフリーで開始",
+    "subtitle": "月間数百万リクエストを処理するプロフェッショナルAPI",
+    "features": [
+      {
+        "title": "クレジットカード不要",
+        "description": "支払い情報なしで無料トライアルを開始"
+      },
+      {
+        "title": "いつでもキャンセル可能",
+        "description": "長期契約や隠れた料金はありません"
+      },
+      {
+        "title": "60秒セットアップ",
+        "description": "簡単なAPIで1分以内に開始"
+      },
+      {
+        "title": "99.9%稼働率",
+        "description": "SLA保証付きのエンタープライズグレードの信頼性"
+      }
+    ]
+  },
+  "exploreData": {
+    "title": "ライブ市場データを探索",
+    "subtitle": "リアルタイムの油価と天然ガス価格を体験。さらに、リザーバーマスタリー層でのみ利用可能な独占的な掘削インテリジェンスデータ。",
+    "cta": "すべてのエネルギー商品を閲覧",
+    "drilling": {
+      "title": "🛢️ 独占的な掘削インテリジェンス",
+      "description": "リザーバーマスタリー層でのみ利用可能 - 従来のソースと比較して98%のコスト削減。",
+      "cta": "掘削データ機能を探索",
+      "metrics": [
+        {
+          "title": "米国リグカウント",
+          "value": "540",
+          "subtitle": "アクティブ掘削リグ",
+          "updated": "週次更新"
+        },
+        {
+          "title": "Permianフラックスプレッド",
+          "value": "295",
+          "subtitle": "アクティブフラッククルー",
+          "updated": "盆地別データ"
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "title": "最適なプランを選択",
+    "subtitle": "スタートアップからエンタープライズまで、油市場データニーズに合ったプランを提供。すべてのプランにリアルタイムデータ、99.9%稼働率、包括的なAPIドキュメントが含まれます。",
+    "cta": "質問がありますか？FAQを確認",
+    "plans": [
+      {
+        "title": "リザーバーマスタリー",
+        "price": "$129 /月",
+        "features": [
+          "月間250,000 APIリクエスト",
+          "すべてのProduction Boost機能",
+          "24/7優先サポート",
+          "専任アカウントマネージャー"
+        ],
+        "cta": "開始",
+        "highlight": "独占データ"
+      },
+      {
+        "title": "プロダクションブースト",
+        "price": "$45 /月",
+        "features": [
+          "月間50,000 APIリクエスト",
+          "すべてのExploration機能",
+          "優先メールサポート",
+          "履歴データアクセス"
+        ],
+        "cta": "開始"
+      },
+      {
+        "title": "エクスプロレーション",
+        "price": "$15 /月",
+        "features": [
+          "月間10,000 APIリクエスト",
+          "リアルタイム油価データ",
+          "基本メールサポート",
+          "99.9%稼働率保証"
+        ],
+        "cta": "開始"
+      }
+    ]
+  },
+  "documentation": {
+    "title": "APIドキュメント",
+    "subtitle": "リアルタイム油価データのシンプルで信頼性の高いREST API",
+    "cta": "完全なドキュメントを表示",
+    "quickStart": {
+      "title": "クイックスタート",
+      "authentication": "AuthorizationヘッダーにAPIトークンを含めます：\n\n`Authorization: Token YOUR_API_TOKEN`\n\nアカウント登録で無料APIトークンを取得。助けが必要？FAQを確認、燃料油仕様を探索、または統合Tipsのブログを読みます。"
+    },
+    "codeExample": {
+      "title": "コード例",
+      "code": "curl https://api.oilpriceapi.com/v1/prices/latest \\\n  -H 'Authorization: Token YOUR_API_TOKEN' \\\n  -H 'Content-Type: application/json'"
+    },
+    "exampleResponse": {
+      "title": "例のレスポンス",
+      "json": {
+        "status": "success",
+        "data": {
+          "price": 80.29,
+          "formatted": "$80.29",
+          "currency": "USD",
+          "code": "BRENT_CRUDE_USD",
+          "type": "spot_price",
+          "created_at": "2024-01-17T20:14:05.698Z"
+        }
+      }
+    },
+    "ctaSection": {
+      "title": "始めましょうか？",
+      "subtitle": "無料アカウントを登録してAPIトークンを即座に取得"
+    }
+  },
+  "faq": {
+    "title": "よくある質問",
+    "subtitle": "油価APIについて知るべきすべて",
+    "cta": "まだ質問がありますか？包括的なドキュメントを確認。",
+    "items": [
+      {
+        "question": "データはどのくらいの頻度で更新されますか？",
+        "answer": "APIは市場時間中に5分ごとにリアルタイム更新を提供します。"
+      },
+      {
+        "question": "どの商品をサポートしていますか？",
+        "answer": "ブレント原油、WTI、天然ガス、金、RBOBガソリン、暖房油などの主要油価ベンチマークをサポート。"
+      },
+      {
+        "question": "無料トライアルはありますか？",
+        "answer": "はい、1,000回無料リクエストで開始、クレジットカード不要。"
+      },
+      {
+        "question": "APIはどれほど安全ですか？",
+        "answer": "トークン認証と99.9%稼働率SLA付きのエンタープライズグレードのセキュリティを使用。"
+      }
+    ]
+  },
+  "social": {
+    "title": "ライブ油価で更新を維持",
+    "subtitle": "リアルタイム油価アラート、市場インサイト、エネルギーニュースのためにソーシャルメディアチャネルをフォロー。",
+    "cta": "最新のエネルギー市場分析を読む",
+    "posts": [
+      {
+        "username": "@oilpricehourly",
+        "time": "1分前",
+        "content": "🛢️ 現在の油価（ライブ更新） 📊 ブレント原油: $77.18/バレル 📊 WTI原油: $73.84/バレル 📊 天然ガス: $3.84/MMBtu ⏰ 15:00 GMT更新 📈 @oilpriceapi経由のデータ #油価 #エネルギー #取引",
+        "likes": 23,
+        "retweets": 8
+      },
+      {
+        "username": "@oilpricehourly",
+        "time": "1時間前",
+        "content": "📈 ブレント原油更新: $77.22/バレル (+0.05%) 最新の在庫データに市場が反応し、ブレント価格がわずかに上昇。WTIは$73.84で安定。 #ブレント原油 #油市場 #エネルギー",
+        "likes": 45,
+        "retweets": 12
+      },
+      {
+        "username": "@oilpricehourly",
+        "time": "2時間前",
+        "content": "⚡ 天然ガスアラート: $3.84/MMBtu 季節需要パターンの中で天然ガス価格が安定。寒波予測が先物に影響を与える可能性。 #天然ガス #エネルギー #取引",
+        "likes": 19,
+        "retweets": 5
+      }
+    ],
+    "connect": {
+      "title": "私たちとつながる",
+      "subtitle": "リアルタイム油価更新とエネルギー市場インサイトのためにフォロー",
+      "cta": "🚀 タイムラインに直接配信される時間ごとの油価アラートを取得",
+      "follow": " @oilpricehourlyをフォロー"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "title": "我们的开发团队",
+    "subtitle": "认识OilPriceAPI背后的天才团队"
+  },
+  "team": {
+    "title": "我们的核心开发者",
+    "subtitle": "热情的专家推动能源数据创新",
+    "members": [
+      {
+        "name": "亚历克斯·约翰逊",
+        "role": "高级后端开发者",
+        "description": "亚历克斯领导我们强大的API基础设施开发，确保无缝数据交付和高性能。",
+        "howServes": [
+          "设计可扩展的微服务用于实时数据处理",
+          "实施安全认证和速率限制",
+          "优化数据库查询以实现亚秒级响应时间",
+          "与数据科学家合作提供准确的价格源"
+        ],
+        "contact": {
+          "email": "alex@oilpriceapi.com",
+          "github": "https://github.com/alexjohnson"
+        },
+        "avatar": "https://via.placeholder.com/64?text=AJ"
+      },
+      {
+        "name": "玛丽亚·加西亚",
+        "role": "全栈开发者",
+        "description": "玛丽亚构建直观的开发者工具和文档，使我们的API适用于所有技能水平。",
+        "howServes": [
+          "为多种编程语言创建全面的SDK",
+          "开发带实时示例的交互式API文档",
+          "设计用户友好的仪表板用于监控使用情况",
+          "集成高级分析以获取开发者洞察"
+        ],
+        "contact": {
+          "email": "maria@oilpriceapi.com",
+          "github": "https://github.com/mariagarcia"
+        },
+        "avatar": "https://via.placeholder.com/64?text=MG"
+      },
+      {
+        "name": "拉杰·帕特尔",
+        "role": "数据工程师",
+        "description": "拉杰确保我们能源数据管道的准确性和可靠性，推动实时市场洞察。",
+        "howServes": [
+          "为多个数据源构建ETL管道",
+          "实施数据质量检查和验证",
+          "优化数据存储以实现成本效率和速度",
+          "监控和维护数据管道健康"
+        ],
+        "contact": {
+          "email": "raj@oilpriceapi.com",
+          "github": "https://github.com/rajpatel"
+        },
+        "avatar": "https://via.placeholder.com/64?text=RP"
+      }
+    ]
+  },
+  "cta": {
+    "title": "加入我们的开发者社区",
+    "text": "今天开始使用OilPriceAPI构建",
+    "to": "/developers/signup"
+  }
+}

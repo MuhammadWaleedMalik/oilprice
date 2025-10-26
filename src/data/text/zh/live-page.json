@@ -1,0 +1,337 @@
+{
+  "hero": {
+    "title": "实时油价数据用于您的应用程序",
+    "subtitle": "简单API。实时数据。5分钟集成。了解更多关于我们的信息",
+    "cta1": {
+      "text": "无需信用卡 1,000次免费请求",
+      "to": "/signup"
+    },
+    "cta2": {
+      "text": "查看我们的安全和隐私政策",
+      "to": "/legal/privacy-policy"
+    },
+    "apiUrl": "api.oilpriceapi.com"
+  },
+  "apiExample": {
+    "title": "实时API响应 - WTI原油",
+    "curlRequest": "curl https://api.oilpriceapi.com/v1/prices/latest?by_code=WTI_USD \\\n-H 'Authorization: Token YOUR_API_TOKEN' \\\n-H 'Content-Type: application/json'",
+    "jsonResponse": {
+      "status": "success",
+      "data": {
+        "price": 58.26,
+        "formatted": "$58.26",
+        "currency": "USD",
+        "unit": "barrel",
+        "timestamp": "2025-10-11T08:51:14.897Z",
+        "code": "WTI_USD",
+        "name": "WTI Crude",
+        "source": "api"
+      }
+    },
+    "livePrice": {
+      "value": "$58.26",
+      "unit": "USD/桶"
+    }
+  },
+  "professionalPath": {
+    "title": "选择您的专业路径",
+    "subtitle": "无论您需要彭博替代方案还是专业期货数据，我们都有适合您分析需求的解决方案。",
+    "cards": [
+      {
+        "title": "彭博替代方案",
+        "subtitle": "适合预算有限的分析师",
+        "description": "与彭博终端相比，节省94%的专业级油价分析。适合需要机构数据但无法负担每年25,000美元企业工具的分析师。",
+        "features": [
+          "Excel整合与模板",
+          "专业市场分析",
+          "每年1,500-3,000美元（对比彭博25,000美元）"
+        ],
+        "cta": {
+          "text": "探索彭博替代方案",
+          "to": "/bloomberg-alternative"
+        }
+      },
+      {
+        "title": "ICE布伦特期货API",
+        "subtitle": "专业交易数据",
+        "description": "提供96个合约月的完整期限结构分析。实时日历价差、顺价/逆价分析以及专业级期货数据。",
+        "features": [
+          "96个连续合约月",
+          "实时价差与曲线分析",
+          "专业交易洞察"
+        ],
+        "cta": {
+          "text": "探索期货API",
+          "to": "/futures-api"
+        }
+      }
+    ]
+  },
+  "features": [
+    {
+      "title": "实时更新",
+      "description": "市场数据每5分钟刷新一次，API响应时间亚秒级"
+    },
+    {
+      "title": "企业级可靠性",
+      "description": "99.9%正常运行时间SLA，具有冗余基础设施和全球CDN"
+    },
+    {
+      "title": "开发者体验",
+      "description": "RESTful API，提供全面文档、SDK和24/7支持"
+    }
+  ],
+  "liveCommodities": {
+    "title": "实时商品价格",
+    "updated": "4分钟前更新",
+    "items": [
+      {
+        "name": "布伦特原油",
+        "unit": "每桶",
+        "price": "$62.09",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "WTI原油",
+        "unit": "每桶",
+        "price": "$58.24",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "天然气",
+        "unit": "每百万英热单位",
+        "price": "$3.13",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "黄金",
+        "unit": "每金衡盎司",
+        "price": "$4000.40",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "RBOB汽油",
+        "unit": "每加仑",
+        "price": "$1.81",
+        "change": "0.00",
+        "percentage": "0.00%"
+      },
+      {
+        "name": "取暖油",
+        "unit": "每加仑",
+        "price": "$2.19",
+        "change": "0.00",
+        "percentage": "0.00%"
+      }
+    ],
+    "footerNote": "价格每5分钟刷新 • 实时市场数据"
+  },
+  "trusted": {
+    "title": "受到83+家全球公司的信任",
+    "subtitle": "加入我们不断增长的客户群",
+    "clients": [
+      "lr72energy.com",
+      "zoondia.in",
+      "navig8group.com",
+      "petroreconcavo.com.br",
+      "nptn.io"
+    ]
+  },
+  "performance": {
+    "title": "企业级性能",
+    "subtitle": "展示我们API可靠性和速度的实时指标。查看详细API状态",
+    "metrics": [
+      {
+        "label": "99.9%",
+        "value": "正常运行时间保证"
+      },
+      {
+        "label": "5 分钟",
+        "value": "更新频率"
+      },
+      {
+        "label": "50ms",
+        "value": "平均响应时间"
+      }
+    ]
+  },
+  "riskFree": {
+    "title": "今天开始无风险试用",
+    "subtitle": "每月服务数百万请求的专业API",
+    "features": [
+      {
+        "title": "无需信用卡",
+        "description": "无需支付信息即可开始免费试用"
+      },
+      {
+        "title": "随时取消",
+        "description": "无长期承诺或隐藏费用"
+      },
+      {
+        "title": "60秒设置",
+        "description": "通过我们简单的API在不到一分钟内开始使用"
+      },
+      {
+        "title": "99.9%正常运行时间",
+        "description": "具有SLA保证的企业级可靠性"
+      }
+    ]
+  },
+  "exploreData": {
+    "title": "探索实时市场数据",
+    "subtitle": "体验我们的实时油价和天然气价格。加上储层精通层级独有的钻探情报数据。",
+    "cta": "浏览所有能源商品",
+    "drilling": {
+      "title": "🛢️ 独家钻探情报",
+      "description": "仅在储层精通层级可用 - 与传统来源相比节省98%。",
+      "cta": "探索钻探数据功能",
+      "metrics": [
+        {
+          "title": "美国钻机数量",
+          "value": "540",
+          "subtitle": "活跃钻机",
+          "updated": "每周更新"
+        },
+        {
+          "title": "Permian压裂扩展",
+          "value": "295",
+          "subtitle": "活跃压裂团队",
+          "updated": "盆地特定数据"
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "title": "选择您的完美计划",
+    "subtitle": "从初创企业到大企业，我们有适合您油市数据需求的正确计划。所有计划包括实时数据、99.9%正常运行时间和全面API文档。",
+    "cta": "有疑问？查看我们的FAQ",
+    "plans": [
+      {
+        "title": "储层精通",
+        "price": "$129 /月",
+        "features": [
+          "每月250,000次API请求",
+          "所有生产提升功能",
+          "24/7优先支持",
+          "专用账户经理"
+        ],
+        "cta": "开始使用",
+        "highlight": "独家数据"
+      },
+      {
+        "title": "生产提升",
+        "price": "$45 /月",
+        "features": [
+          "每月50,000次API请求",
+          "所有探索功能",
+          "优先电子邮件支持",
+          "历史数据访问"
+        ],
+        "cta": "开始使用"
+      },
+      {
+        "title": "探索",
+        "price": "$15 /月",
+        "features": [
+          "每月10,000次API请求",
+          "实时油价数据",
+          "基本电子邮件支持",
+          "99.9%正常运行时间保证"
+        ],
+        "cta": "开始使用"
+      }
+    ]
+  },
+  "documentation": {
+    "title": "API文档",
+    "subtitle": "用于实时油价数据的简单、可靠REST API",
+    "cta": "查看完整文档",
+    "quickStart": {
+      "title": "快速入门",
+      "authentication": "在Authorization头部包含您的API令牌：\n\n`Authorization: Token YOUR_API_TOKEN`\n\n通过注册账户获取免费API令牌。需要帮助？查看我们的FAQ，探索我们的燃料油规格，或阅读我们的博客以获取集成提示。"
+    },
+    "codeExample": {
+      "title": "代码示例",
+      "code": "curl https://api.oilpriceapi.com/v1/prices/latest \\\n  -H 'Authorization: Token YOUR_API_TOKEN' \\\n  -H 'Content-Type: application/json'"
+    },
+    "exampleResponse": {
+      "title": "示例响应",
+      "json": {
+        "status": "success",
+        "data": {
+          "price": 80.29,
+          "formatted": "$80.29",
+          "currency": "USD",
+          "code": "BRENT_CRUDE_USD",
+          "type": "spot_price",
+          "created_at": "2024-01-17T20:14:05.698Z"
+        }
+      }
+    },
+    "ctaSection": {
+      "title": "准备好开始了吗？",
+      "subtitle": "注册免费账户并立即获取您的API令牌"
+    }
+  },
+  "faq": {
+    "title": "常见问题",
+    "subtitle": "关于我们的油价API的一切您需要知道的内容",
+    "cta": "还有疑问？查看我们的全面文档。",
+    "items": [
+      {
+        "question": "数据多久更新一次？",
+        "answer": "我们的API在市场交易时间内每5分钟提供实时更新。"
+      },
+      {
+        "question": "您支持哪些商品？",
+        "answer": "我们支持主要油价基准，如布伦特原油、WTI、天然气、黄金、RBOB汽油和取暖油。"
+      },
+      {
+        "question": "有免费试用吗？",
+        "answer": "是的，以1,000次免费请求开始，无需信用卡。"
+      },
+      {
+        "question": "API有多安全？",
+        "answer": "我们使用企业级安全，具有令牌认证和99.9%正常运行时间SLA。"
+      }
+    ]
+  },
+  "social": {
+    "title": "通过实时油价保持更新",
+    "subtitle": "关注我们的社交媒体频道，获取实时油价警报、市场洞察和能源新闻。",
+    "cta": "阅读我们最新的能源市场分析",
+    "posts": [
+      {
+        "username": "@oilpricehourly",
+        "time": "1分钟前",
+        "content": "🛢️ 当前油价（实时更新） 📊 布伦特原油: $77.18/桶 📊 WTI原油: $73.84/桶 📊 天然气: $3.84/MMBtu ⏰ 15:00 GMT更新 📈 数据来自 @oilpriceapi #油价 #能源 #交易",
+        "likes": 23,
+        "retweets": 8
+      },
+      {
+        "username": "@oilpricehourly",
+        "time": "1小时前",
+        "content": "📈 布伦特原油更新: $77.22/桶 (+0.05%) 布伦特定价小幅上涨，因为市场对最新库存数据做出反应。WTI保持在$73.84稳定。 #布伦特原油 #油市 #能源",
+        "likes": 45,
+        "retweets": 12
+      },
+      {
+        "username": "@oilpricehourly",
+        "time": "2小时前",
+        "content": "⚡ 天然气警报: $3.84/MMBtu 天然气价格在季节性需求模式中保持稳定。寒潮预测可能影响期货。 #天然气 #能源 #交易",
+        "likes": 19,
+        "retweets": 5
+      }
+    ],
+    "connect": {
+      "title": "与我们联系",
+      "subtitle": "关注我们获取实时油价更新和能源市场洞察",
+      "cta": "🚀 直接发送到您的时间线获取小时油价警报",
+      "follow": "关注 @oilpricehourly"
+    }
+  }
+}

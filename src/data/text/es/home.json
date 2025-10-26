@@ -1,0 +1,260 @@
+{
+  "page1": {
+    "title": "API de Datos de Precios de Petróleo en Tiempo Real",
+    "subtitle": "Datos de precios de petróleo precisos y confiables para tus aplicaciones",
+    "description": "Accede a datos de precios de petróleo en tiempo real e históricos a través de nuestra robusta API. Obtén Brent Crude, WTI y otros benchmarks importantes con confiabilidad de nivel empresarial.",
+    "cta1": {
+      "text": "Inicia prueba gratuita",
+      "to": "/signup"
+    },
+    "cta2": {
+      "text": "Ver documentación",
+      "to": "/docs"
+    }
+  },
+  "page2": {
+    "title": "Elige tu camino profesional",
+    "subtitle": "Ya sea que necesites alternativas a Bloomberg o datos de futuros profesionales, tenemos la solución adecuada para tus necesidades de análisis.",
+    "features": [
+      {
+        "title": "Alternativa a Bloomberg",
+        "subtitle": "Para analistas conscientes del presupuesto",
+        "description": "Análisis de petróleo de grado profesional con un ahorro del 94% frente a Bloomberg Terminal. Perfecto para analistas que necesitan datos institucionales pero no pueden permitirse herramientas empresariales de $25,000/año.",
+        "ticks": [
+          {"text": "Integración y plantillas de Excel"},
+          {"text": "Análisis de mercado profesional"},
+          {"text": "$1,500-3,000/año (vs $25K de Bloomberg)"}
+        ],
+        "cta": {
+          "text": "Saber más",
+          "to": "/blogs"
+        }
+      },
+      {
+        "title": "API de Futuros Brent de ICE",
+        "subtitle": "Datos de trading profesional",
+        "description": "Análisis completo de la estructura de plazos con 96 meses de contratos. Diferenciales de calendario en tiempo real, análisis de contango/retroceso y datos de futuros de grado profesional.",
+        "ticks": [
+          {"text": "96 meses de contratos consecutivos"},
+          {"text": "Diferenciales y análisis de curvas en tiempo real"},
+          {"text": "Perspectivas de trading profesional"}
+        ],
+        "cta": {
+          "text": "Explorar datos",
+          "to": "blogs"
+        }
+      }
+    ]
+  },
+  "page3": {
+    "title": "",
+    "services": [
+      {
+        "title": "Actualizaciones en tiempo real",
+        "description": "Datos de mercado actualizados cada 5 minutos con tiempos de respuesta de API de menos de un segundo"
+      },
+      {
+        "title": "Confiabilidad empresarial",
+        "description": "Datos completos para productos petrolíferos refinados en mercados y regiones globales."
+      },
+      {
+        "title": "Análisis de mercado",
+        "description": "Análisis avanzados y perspectivas para ayudarte a tomar decisiones de trading informadas."
+      }
+    ]
+  },
+  "page4": {
+    "title": "Precios de commodities en vivo",
+    "oilPrices": [
+      {
+        "name": "Petróleo Brent Crude",
+        "price": "$82.09",
+        "change": "+0.45",
+        "percentage": "+0.55%",
+        "unit": "por barril"
+      },
+      {
+        "name": "Petróleo WTI",
+        "price": "$78.15",
+        "change": "+0.32",
+        "percentage": "+0.41%",
+        "unit": "por barril"
+      },
+      {
+        "name": "Gas Natural",
+        "price": "$2.85",
+        "change": "-0.03",
+        "percentage": "-1.04%",
+        "unit": "por MMBtu"
+      },
+      {
+        "name": "Aceite de calefacción",
+        "price": "$2.68",
+        "change": "+0.12",
+        "percentage": "+0.45%",
+        "unit": "por galón"
+      }
+    ]
+  },
+  "page5": {
+    "title": "Confiado por líderes de la industria",
+    "partners": [
+      {"name": "Compañía A", "logo": ""},
+      {"name": "Compañía B", "logo": ""},
+      {"name": "Compañía C", "logo": ""},
+      {"name": "Compañía D", "logo": ""},
+      {"name": "Compañía E", "logo": ""}
+    ]
+  },
+  "page6": {
+    "title": "Comienza sin riesgos hoy",
+    "features": [
+      {
+        "title": "Sin tarjetas de crédito",
+        "description": "Inicia tu prueba gratuita sin información de pago"
+      },
+      {
+        "title": "Cancela en cualquier momento",
+        "description": "Sin compromisos a largo plazo ni tarifas ocultas."
+      },
+      {
+        "title": "Configuración en 60 segundos",
+        "description": "Comienza en menos de un minuto con nuestra API simple"
+      },
+      {
+        "title": "99.9% de tiempo de actividad",
+        "description": "Confiabilidad de nivel empresarial con garantía de SLA"
+      }
+    ]
+  },
+  "page7": {
+    "title": "Explora datos de mercado en vivo",
+    "subtitle": "Observa nuestros precios de petróleo y gas natural en tiempo real en acción. Además, datos exclusivos de inteligencia de perforación con el nivel de Maestría en Reservorios.",
+    "description": "Explora todos los commodities energéticos",
+    "plans": [
+      {
+        "title": "Petróleo Brent Crude",
+        "subtitle": "USD por barril",
+        "price": "$62.09"
+      },
+      {
+        "title": "Petróleo WTI",
+        "subtitle": "USD por barril",
+        "price": "$149"
+      },
+      {
+        "title": "Gas Natural",
+        "subtitle": "USD por barril",
+        "price": "$499"
+      }
+    ]
+  },
+  "page8": {
+    "title": "🛢️ Inteligencia de perforación exclusiva",
+    "description": "Disponible solo con el nivel de Maestría en Reservorios - Ahorra un 98% frente a fuentes tradicionales.",
+    "offerings": [
+      {
+        "title": "Conteo de plataformas en EE. UU.",
+        "description": "Perspectivas profundas sobre tendencias de mercado, volatilidad y patrones de trading con análisis avanzados.",
+        "cta": {
+          "text": "Ver análisis",
+          "to": "/blogs"
+        }
+      },
+      {
+        "title": "Integración de API",
+        "description": "API REST fácil de integrar con documentación completa y bibliotecas de clientes.",
+        "cta": {
+          "text": "Ver documentación",
+          "to": "/blogs"
+        }
+      }
+    ]
+  },
+  "page9": {
+    "title": "Elige tu plan perfecto",
+    "plans": [
+      {
+        "name": "Inicial",
+        "price": "$49",
+        "period": "mes",
+        "features": [
+          {"text": "1,000 llamadas API/día", "available": true},
+          {"text": "Datos en tiempo real", "available": true},
+          {"text": "1 año de datos históricos", "available": true},
+          {"text": "Soporte por correo electrónico", "available": true},
+          {"text": "Análisis avanzados", "available": false}
+        ],
+        "cta": {
+          "text": "Inicia prueba gratuita",
+          "to": "/signup/starter"
+        }
+      },
+      {
+        "name": "Profesional",
+        "price": "$149",
+        "period": "mes",
+        "features": [
+          {"text": "10,000 llamadas API/día", "available": true},
+          {"text": "Datos en tiempo real", "available": true},
+          {"text": "5 años de datos históricos", "available": true},
+          {"text": "Soporte prioritario", "available": true},
+          {"text": "Análisis avanzados", "available": true}
+        ],
+        "cta": {
+          "text": "Inicia prueba gratuita",
+          "to": "/signup/professional"
+        }
+      },
+      {
+        "name": "Empresarial",
+        "price": "$499",
+        "period": "mes",
+        "features": [
+          {"text": "Llamadas API ilimitadas", "available": true},
+          {"text": "Datos en tiempo real", "available": true},
+          {"text": "Datos históricos completos", "available": true},
+          {"text": "Soporte dedicado 24/7", "available": true},
+          {"text": "Análisis avanzados", "available": true}
+        ],
+        "cta": {
+          "text": "Contactar a ventas",
+          "to": "/contact"
+        }
+      }
+    ]
+  },
+  "page10": {
+    "title": "¿Listo para comenzar?",
+    "subtitle": "Únete a miles de desarrolladores y empresas que usan nuestra API de datos de precios de petróleo",
+    "cta": {
+      "text": "Inicia tu prueba gratuita",
+      "to": "/signup"
+    }
+  },
+  "page11": {
+    "title": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "question": "¿Con qué frecuencia se actualizan los datos de precios de petróleo?",
+        "answer": "Nuestros datos en tiempo real se actualizan cada minuto durante las horas de mercado. Ofrecemos actualizaciones continuas de streaming para sesiones de trading activas y actualizaciones periódicas para trading fuera de horario."
+      },
+      {
+        "question": "¿Qué benchmarks de petróleo soportan?",
+        "answer": "Soportamos todos los benchmarks de crudo principales, incluyendo Brent Crude, WTI (West Texas Intermediate), Dubai Crude y la Cesta de Referencia de la OPEP, junto con varios benchmarks regionales."
+      },
+      {
+        "question": "¿Puedo obtener datos históricos?",
+        "answer": "Sí, proporcionamos datos históricos completos que se remontan a más de 20 años para la mayoría de los benchmarks. Puedes acceder a precios históricos diarios, semanales y mensuales a través de nuestra API."
+      },
+      {
+        "question": "¿Hay una prueba gratuita disponible?",
+        "answer": "Sí, ofrecemos una prueba gratuita de 14 días para todos nuestros planes. Obtienes acceso completo a nuestra API con límites de uso generosos durante el período de prueba."
+      }
+    ]
+  },
+  "page12": {
+    "title": "Ponte en contacto",
+    "subtitle": "¿Tienes preguntas sobre nuestra API de datos de precios de petróleo? Nuestro equipo está aquí para ayudarte a comenzar y responder cualquier pregunta que puedas tener."
+  }
+}

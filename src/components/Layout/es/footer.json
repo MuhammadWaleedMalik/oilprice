@@ -1,0 +1,63 @@
+{
+  "footer": {
+    "oilPriceAPI": {
+      "title": "API de Precio del Petróleo",
+      "items": [
+        "Datos de precio del petróleo en tiempo real y análisis de mercado para desarrolladores y empresas",
+        "Acerca de Nosotros",
+        "Contacto"
+      ]
+    },
+    "product": {
+      "title": "Producto",
+      "items": [
+        "Precios",
+        "Documentación de API",
+        "Ejemplos de código",
+        "Comenzar Gratis",
+        "Tablero (Dashboard)"
+      ]
+    },
+    "resources": {
+      "title": "Recursos",
+      "items": [
+        "Blog",
+        "Guía de Inicio Rápido",
+        "Preguntas Frecuentes",
+        "Centro de Soporte",
+        "Estado del API"
+      ]
+    },
+    "commodities": {
+      "title": "Materias Primas",
+      "items": [
+        "Petróleo WTI",
+        "Petróleo Brent",
+        "API de Futuros Brent",
+        "Alternativa Bloomberg",
+        "Gas Natural",
+        "Todas las Commodities"
+      ]
+    },
+    "legal": {
+      "title": "Legal",
+      "items": [
+        "Política de Privacidad",
+        "Términos de Servicio",
+        "Seguridad",
+        "Mapa del Sitio"
+      ]
+    },
+    "copyright": "© 2025 API de Precio del Petróleo. TODOS LOS DERECHOS RESERVADOS."
+  },
+  "languageSelector": {
+    "heading": "Idiomas",
+    "changeLanguageLabel": "Cambiar Idioma",
+    "languages": {
+      "en": { "name": "English", "flag": "🇬🇧" },
+      "zh": { "name": "中文", "flag": "🇨🇳" },
+      "ja": { "name": "日本語", "flag": "🇯🇵" },
+      "es": { "name": "Español", "flag": "🇪🇸" }
+    }
+  }
+}

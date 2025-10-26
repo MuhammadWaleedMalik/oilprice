@@ -1,0 +1,260 @@
+{
+  "page1": {
+    "title": "实时油价数据API",
+    "subtitle": "为您的应用程序提供准确、可靠的油价数据",
+    "description": "通过我们强大的API获取实时和历史油价数据。包括布伦特原油、WTI以及其他主要油价基准，具有企业级可靠性。",
+    "cta1": {
+      "text": "开始免费试用",
+      "to": "/signup"
+    },
+    "cta2": {
+      "text": "查看文档",
+      "to": "/docs"
+    }
+  },
+  "page2": {
+    "title": "选择您的专业路径",
+    "subtitle": "无论您需要彭博替代方案还是专业期货数据，我们都有适合您分析需求的解决方案。",
+    "features": [
+      {
+        "title": "彭博替代方案",
+        "subtitle": "适合预算有限的分析师",
+        "description": "与彭博终端相比，节省94%的专业级油价分析。适合需要机构数据但无法负担每年25,000美元企业工具的分析师。",
+        "ticks": [
+          {"text": "Excel整合与模板"},
+          {"text": "专业市场分析"},
+          {"text": "每年1,500-3,000美元（对比彭博25,000美元）"}
+        ],
+        "cta": {
+          "text": "了解更多",
+          "to": "/blogs"
+        }
+      },
+      {
+        "title": "ICE布伦特期货API",
+        "subtitle": "专业交易数据",
+        "description": "提供96个合约月的完整期限结构分析。实时日历价差、顺价/逆价分析以及专业级期货数据。",
+        "ticks": [
+          {"text": "96个连续合约月"},
+          {"text": "实时价差与曲线分析"},
+          {"text": "专业交易洞察"}
+        ],
+        "cta": {
+          "text": "探索数据",
+          "to": "blogs"
+        }
+      }
+    ]
+  },
+  "page3": {
+    "title": "",
+    "services": [
+      {
+        "title": "实时更新",
+        "description": "市场数据每5分钟刷新一次，API响应时间亚秒级"
+      },
+      {
+        "title": "企业级可靠性",
+        "description": "全球市场和地区的精炼石油产品的全面数据。"
+      },
+      {
+        "title": "市场分析",
+        "description": "高级分析和洞察，帮助您做出明智的交易决策。"
+      }
+    ]
+  },
+  "page4": {
+    "title": "实时商品价格",
+    "oilPrices": [
+      {
+        "name": "布伦特原油",
+        "price": "$82.09",
+        "change": "+0.45",
+        "percentage": "+0.55%",
+        "unit": "每桶"
+      },
+      {
+        "name": "WTI原油",
+        "price": "$78.15",
+        "change": "+0.32",
+        "percentage": "+0.41%",
+        "unit": "每桶"
+      },
+      {
+        "name": "天然气",
+        "price": "$2.85",
+        "change": "-0.03",
+        "percentage": "-1.04%",
+        "unit": "每百万英热单位"
+      },
+      {
+        "name": "取暖油",
+        "price": "$2.68",
+        "change": "+0.12",
+        "percentage": "+0.45%",
+        "unit": "每加仑"
+      }
+    ]
+  },
+  "page5": {
+    "title": "受到行业领导者的信任",
+    "partners": [
+      {"name": "公司A", "logo": ""},
+      {"name": "公司B", "logo": ""},
+      {"name": "公司C", "logo": ""},
+      {"name": "公司D", "logo": ""},
+      {"name": "公司E", "logo": ""}
+    ]
+  },
+  "page6": {
+    "title": "今天开始无风险试用",
+    "features": [
+      {
+        "title": "无需信用卡",
+        "description": "无需支付信息即可开始免费试用"
+      },
+      {
+        "title": "随时取消",
+        "description": "无长期承诺或隐藏费用。"
+      },
+      {
+        "title": "60秒设置",
+        "description": "通过我们简单的API在不到一分钟内开始使用"
+      },
+      {
+        "title": "99.9%正常运行时间",
+        "description": "具有SLA保证的企业级可靠性"
+      }
+    ]
+  },
+  "page7": {
+    "title": "探索实时市场数据",
+    "subtitle": "体验我们的实时油价和天然气价格。加上储层精通层级独有的钻探情报数据。",
+    "description": "浏览所有能源商品",
+    "plans": [
+      {
+        "title": "布伦特原油",
+        "subtitle": "美元/桶",
+        "price": "$62.09"
+      },
+      {
+        "title": "WTI原油",
+        "subtitle": "美元/桶",
+        "price": "$149"
+      },
+      {
+        "title": "天然气",
+        "subtitle": "美元/桶",
+        "price": "$499"
+      }
+    ]
+  },
+  "page8": {
+    "title": "🛢️ 独家钻探情报",
+    "description": "仅在储层精通层级可用 - 与传统来源相比节省98%。",
+    "offerings": [
+      {
+        "title": "美国钻机数量",
+        "description": "通过高级分析深入了解市场趋势、波动性和交易模式。",
+        "cta": {
+          "text": "查看分析",
+          "to": "/blogs"
+        }
+      },
+      {
+        "title": "API整合",
+        "description": "易于整合的REST API，提供全面的文档和客户端库。",
+        "cta": {
+          "text": "查看文档",
+          "to": "/blogs"
+        }
+      }
+    ]
+  },
+  "page9": {
+    "title": "选择您的完美计划",
+    "plans": [
+      {
+        "name": "初级",
+        "price": "$49",
+        "period": "月",
+        "features": [
+          {"text": "每天1,000次API调用", "available": true},
+          {"text": "实时数据", "available": true},
+          {"text": "1年历史数据", "available": true},
+          {"text": "电子邮件支持", "available": true},
+          {"text": "高级分析", "available": false}
+        ],
+        "cta": {
+          "text": "开始免费试用",
+          "to": "/signup/starter"
+        }
+      },
+      {
+        "name": "专业",
+        "price": "$149",
+        "period": "月",
+        "features": [
+          {"text": "每天10,000次API调用", "available": true},
+          {"text": "实时数据", "available": true},
+          {"text": "5年历史数据", "available": true},
+          {"text": "优先支持", "available": true},
+          {"text": "高级分析", "available": true}
+        ],
+        "cta": {
+          "text": "开始免费试用",
+          "to": "/signup/professional"
+        }
+      },
+      {
+        "name": "企业",
+        "price": "$499",
+        "period": "月",
+        "features": [
+          {"text": "无限API调用", "available": true},
+          {"text": "实时数据", "available": true},
+          {"text": "完整历史数据", "available": true},
+          {"text": "24/7专用支持", "available": true},
+          {"text": "高级分析", "available": true}
+        ],
+        "cta": {
+          "text": "联系销售",
+          "to": "/contact"
+        }
+      }
+    ]
+  },
+  "page10": {
+    "title": "准备好开始了吗？",
+    "subtitle": "加入数千名使用我们油价数据API的开发者和企业",
+    "cta": {
+      "text": "开始您的免费试用",
+      "to": "/signup"
+    }
+  },
+  "page11": {
+    "title": "常见问题",
+    "faqs": [
+      {
+        "question": "油价数据多久更新一次？",
+        "answer": "我们的实时数据在市场交易时间每分钟更新。我们为活跃交易时段提供连续流更新，为盘后交易提供定期更新。"
+      },
+      {
+        "question": "你们支持哪些油价基准？",
+        "answer": "我们支持所有主要原油基准，包括布伦特原油、WTI（西德克萨斯中质油）、迪拜原油和OPEC参考篮子，以及各种区域基准。"
+      },
+      {
+        "question": "可以获取历史数据吗？",
+        "answer": "是的，我们为大多数基准提供超过20年的全面历史数据。您可以通过我们的API访问每日、每周和每月的历史价格。"
+      },
+      {
+        "question": "有免费试用吗？",
+        "answer": "是的，我们为所有计划提供14天的免费试用。您在试用期间可以完全访问我们的API，并享有慷慨的使用限制。"
+      }
+    ]
+  },
+  "page12": {
+    "title": "联系我们",
+    "subtitle": "对我们的油价数据API有疑问？我们的团队随时为您提供帮助，解答您可能有的任何问题。"
+  }
+}

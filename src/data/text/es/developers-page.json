@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "title": "Nuestro Equipo de Desarrolladores",
+    "subtitle": "Conoce las brillantes mentes detrás de OilPriceAPI"
+  },
+  "team": {
+    "title": "Nuestros Desarrolladores Principales",
+    "subtitle": "Expertos apasionados impulsando la innovación en datos energéticos",
+    "members": [
+      {
+        "name": "Alex Johnson",
+        "role": "Desarrollador Backend Senior",
+        "description": "Alex lidera el desarrollo de nuestra robusta infraestructura de API, asegurando entrega de datos sin interrupciones y alto rendimiento.",
+        "howServes": [
+          "Diseña microservicios escalables para procesamiento de datos en tiempo real",
+          "Implementa autenticación segura y limitación de tasas",
+          "Optimiza consultas de base de datos para tiempos de respuesta subsegundos",
+          "Colabora con científicos de datos para feeds de precios precisos"
+        ],
+        "contact": {
+          "email": "alex@oilpriceapi.com",
+          "github": "https://github.com/alexjohnson"
+        },
+        "avatar": "https://via.placeholder.com/64?text=AJ"
+      },
+      {
+        "name": "María García",
+        "role": "Desarrolladora Full-Stack",
+        "description": "María construye herramientas intuitivas para desarrolladores y documentación, haciendo que nuestra API sea accesible para todos los niveles de habilidad.",
+        "howServes": [
+          "Crea SDKs completos para múltiples lenguajes de programación",
+          "Desarrolla documentación interactiva de API con ejemplos en vivo",
+          "Diseña tableros amigables para el usuario para monitoreo de uso",
+          "Integra analíticas avanzadas para insights de desarrolladores"
+        ],
+        "contact": {
+          "email": "maria@oilpriceapi.com",
+          "github": "https://github.com/mariagarcia"
+        },
+        "avatar": "https://via.placeholder.com/64?text=MG"
+      },
+      {
+        "name": "Raj Patel",
+        "role": "Ingeniero de Datos",
+        "description": "Raj asegura la precisión y confiabilidad de nuestros pipelines de datos energéticos, impulsando insights de mercado en tiempo real.",
+        "howServes": [
+          "Construye pipelines ETL para múltiples fuentes de datos",
+          "Implementa verificaciones de calidad de datos y validación",
+          "Optimiza almacenamiento de datos para eficiencia de costos y velocidad",
+          "Monitorea y mantiene la salud de pipelines de datos"
+        ],
+        "contact": {
+          "email": "raj@oilpriceapi.com",
+          "github": "https://github.com/rajpatel"
+        },
+        "avatar": "https://via.placeholder.com/64?text=RP"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Únete a Nuestra Comunidad de Desarrolladores",
+    "text": "Comienza a Construir con OilPriceAPI Hoy",
+    "to": "/developers/signup"
+  }
+}

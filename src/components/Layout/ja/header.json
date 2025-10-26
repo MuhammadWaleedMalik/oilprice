@@ -1,0 +1,35 @@
+{
+  "logoAlt": "{websiteName} ロゴ",
+  "nav": {
+    "liveData": "ライブデータ",
+    "developers": "開発者",
+    "blog": "ブログ",
+    "pricing": "価格",
+    "docs": "ドキュメント",
+    "login": "ログイン",
+    "signup": "サインアップ",
+    "logout": "ログアウト"
+  },
+  "languageSelector": {
+    "heading": "言語",
+    "changeLanguageLabel": "言語を変更",
+    "languages": {
+      "en": {
+        "name": "英語",
+        "flag": "🇬🇧"
+      },
+      "zh": {
+        "name": "中国語",
+        "flag": "🇨🇳"
+      },
+      "ja": {
+        "name": "日本語",
+        "flag": "🇯🇵"
+      },
+      "es": {
+        "name": "スペイン語",
+        "flag": "🇪🇸"
+      }
+    }
+  }
+}

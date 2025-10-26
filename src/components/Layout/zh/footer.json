@@ -1,0 +1,63 @@
+{
+  "footer": {
+    "oilPriceAPI": {
+      "title": "石油价格 API",
+      "items": [
+        "用于开发者和企业的实时油价数据与市场分析",
+        "关于我们",
+        "联系我们"
+      ]
+    },
+    "product": {
+      "title": "产品",
+      "items": [
+        "定价",
+        "API 文档",
+        "代码示例",
+        "免费开始",
+        "仪表板"
+      ]
+    },
+    "resources": {
+      "title": "资源",
+      "items": [
+        "博客",
+        "快速入门指南",
+        "常见问题",
+        "支持中心",
+        "API 状态"
+      ]
+    },
+    "commodities": {
+      "title": "大宗商品",
+      "items": [
+        "WTI 原油",
+        "布伦特原油",
+        "布伦特期货 API",
+        "彭博替代方案",
+        "天然气",
+        "所有商品"
+      ]
+    },
+    "legal": {
+      "title": "法律",
+      "items": [
+        "隐私政策",
+        "服务条款",
+        "安全性",
+        "网站地图"
+      ]
+    },
+    "copyright": "© 2025 石油价格 API。版权所有。"
+  },
+  "languageSelector": {
+    "heading": "语言",
+    "changeLanguageLabel": "切换语言",
+    "languages": {
+      "en": { "name": "English", "flag": "🇬🇧" },
+      "zh": { "name": "中文", "flag": "🇨🇳" },
+      "ja": { "name": "日本語", "flag": "🇯🇵" },
+      "es": { "name": "Español", "flag": "🇪🇸" }
+    }
+  }
+}
