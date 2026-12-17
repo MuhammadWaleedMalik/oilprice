@@ -5,25 +5,25 @@ import { LanguageProvider } from './contexts/LanguageContext';
 import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
-import Home from './pages/Home';
-import About from './pages/About';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Privacy from './pages/Privacy';
-import Blog from './pages/Blog';
-import Cookies from './pages/Cookies';
-import Terms from './pages/Terms';
+import Home from './views/Home';
+import About from './views/About';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Privacy from './views/Privacy';
+import Blog from './views/Blog';
+import Cookies from './views/Cookies';
+import Terms from './views/Terms';
 
-import FAQs from './pages/Faqs';
+import FAQs from './views/Faqs';
 
 
-import Join from './pages/Services/JoinChurches';
-import Donate from './pages/Services/Donate';
-import Pledges from './pages/Services/Pledges';
-import ManageEvents from './pages/Services/ManageEvents';
-import Pricing from './pages/Pricing';
-import LivePage from './pages/LivePage';
-import DevelopersPage from './pages/Developers';
+import Join from './views/Services/JoinChurches';
+import Donate from './views/Services/Donate';
+import Pledges from './views/Services/Pledges';
+import ManageEvents from './views/Services/ManageEvents';
+import Pricing from './views/Pricing';
+import LivePage from './views/LivePage';
+import DevelopersPage from './views/Developers';
 
 
 

@@ -3,27 +3,35 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { motion } from 'framer-motion';
 
 // Import language files
-import enPrivacy from '../data/text/en/privacy.json';
-import zhPrivacy from '../data/text/zh/privacy.json';
-import jaPrivacy from '../data/text/ja/privacy.json';
-import esPrivacy from '../data/text/es/privacy.json';
+import enTerms from '../data/text/en/terms.json';
+import zhTerms from '../data/text/zh/terms.json';
+import jaTerms from '../data/text/ja/terms.json';
+import esTerms from '../data/text/es/terms.json';
 
 const languageMap = {
-  en: enPrivacy,
-  zh: zhPrivacy,
-  ja: jaPrivacy,
-  es: esPrivacy,
+  en: enTerms,
+  zh: zhTerms,
+  ja: jaTerms,
+  es: esTerms,
 };
+
+interface Subsection {
+  title?: string;
+  content?: string;
+}
+
+interface Section {
+  title?: string;
+  content?: string;
+  subsections?: Subsection[];
+}
 
 interface TermsContent {
   lastUpdated?: string;
-  sections?: Array<{
-    title?: string;
-    content?: string;
-  }>;
+  sections?: Section[];
 }
 
-const Privacy: React.FC = () => {
+const Terms: React.FC = () => {
   const { currentLanguage } = useLanguage();
   const defaultContent = languageMap.en as TermsContent;
 
@@ -40,8 +48,8 @@ const Privacy: React.FC = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold mb-6 text-black">
-            Privacy Policy
-          </h1>
+              Terms of Service
+           </h1>
           <p className="text-lg text-gray-600" style={{ color: primaryColor }}>
             {pageContent.lastUpdated}
           </p>
@@ -50,14 +58,14 @@ const Privacy: React.FC = () => {
         {/* Content Sections */}
         <div className="space-y-16">
           {pageContent.sections?.map((section, index) => (
-            <motion.div 
+            <motion.div
               key={index}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="bg-white p-8 rounded-lg shadow-sm border border-gray-100"
             >
-              <h2 
+              <h2
                 className="text-2xl md:text-3xl font-bold mb-6 text-black"
                 style={{ borderBottom: `3px solid ${primaryColor}`, display: 'inline-block' }}
               >
@@ -69,6 +77,22 @@ const Privacy: React.FC = () => {
                     {paragraph}
                   </p>
                 ))}
+                {/* Subsections */}
+                {section.subsections?.map((subsection, subIndex) => (
+                  <div key={subIndex} className="mt-6 pl-4 border-l-2 border-gray-200">
+                    <h3
+                      className="text-xl md:text-2xl font-semibold mb-4 text-black"
+                      style={{ borderBottom: `2px solid ${primaryColor}`, display: 'inline-block' }}
+                    >
+                      {subsection.title}
+                    </h3>
+                    {subsection.content?.split('\n').map((paragraph, pSubIndex) => (
+                      <p key={pSubIndex} className="text-gray-700 mb-4 text-base">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                ))}
               </div>
             </motion.div>
           ))}
@@ -77,13 +101,13 @@ const Privacy: React.FC = () => {
         {/* Footer */}
         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
           <p className="text-gray-600">
-            If you have any questions about these terms, please contact us at{' '}
-            <a 
-              href="mailto:privacy@tithe.ly" 
+            Si tiene alguna pregunta sobre estos términos, contáctenos en{' '}
+            <a
+              href="mailto:oilprico@info.com"
               className="font-medium hover:underline"
               style={{ color: primaryColor }}
             >
-              privacy@tithe.ly
+              oilprico@info.com
             </a>
           </p>
         </div>
@@ -92,4 +116,4 @@ const Privacy: React.FC = () => {
   );
 };
 
-export default Privacy;
+export default Terms;

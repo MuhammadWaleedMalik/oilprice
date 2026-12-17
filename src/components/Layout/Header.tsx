@@ -39,7 +39,7 @@ const Header = () => {
         link.rel = 'icon';
         document.head.appendChild(link);
       }
-      link.href = websiteInfo?.favicon ?? '/favicon.ico';
+      link.href = '/oilprico.png';
     };
     setFavicon();
   }, []);
